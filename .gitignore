@@ -1,0 +1,6 @@
+*.exe
+*.obj
+bank
+lifetime_test
+tests/tmp/
+BankSystem.zip
